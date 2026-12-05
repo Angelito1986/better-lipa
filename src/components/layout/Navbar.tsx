@@ -84,28 +84,28 @@ const Navbar: React.FC = () => {
           </div>
         </div>
       </div>
-
       {/* Main navigation */}
       <div className="container mx-auto px-4">
-        <div className="flex justify-between items-center py-4">
+        <div className="flex justify-between items-center py-3">
           <div className="flex items-center">
-            <Link to="/" className="flex items-center">
-              <img
-                src="/better-lipa-logo.png"
-                alt="Better Lipa Logo"
-                className="h-12 w-12 mr-3 object-contain"
-              />
+            <Link to="/" className="flex items-center group">
+              <div className="relative h-16 w-16 md:h-20 md:w-20 mr-3.5 shrink-0 rounded-full overflow-hidden shadow-md ring-2 ring-red-700/20 transition-transform group-hover:scale-105">
+                <img
+                  src="/better-lipa-logo.png"
+                  alt="Better Lipa Logo"
+                  className="h-full w-full object-cover scale-[1.26]"
+                />
+              </div>
               <div>
-                <div className="text-black font-bold">
+                <div className="text-black font-extrabold text-lg leading-tight">
                   {import.meta.env.VITE_GOVERNMENT_NAME}
                 </div>
-                <div className="text-xs text-gray-800">
+                <div className="text-xs md:text-sm font-semibold text-gray-800">
                   {t('site_description')}
                 </div>
               </div>
             </Link>
           </div>
-
           {/* Desktop navigation */}
           <div className="hidden lg:flex items-center space-x-8 pr-24">
             {mainNavigation.map(item => (
@@ -114,18 +114,20 @@ const Navbar: React.FC = () => {
                   href={item.href}
                   className="flex items-center text-gray-700 hover:text-primary-600 font-medium transition-colors"
                 >
-                  {t(`navbar.${item.label.replace(' ', '').toLowerCase()}`)}
+                  {t(`navbar.${item.label.replace(' ', '').toLowerCase()}`)}{' '}
                   {item.children && (
                     <ChevronDown className="ml-1 h-4 w-4 text-gray-800 group-hover:text-primary-600 transition-colors" />
-                  )}
-                </a>
+                  )}{' '}
+                </a>{' '}
                 {item.children && (
                   <div className="absolute left-0 mt-2 w-56 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                    {' '}
                     <div
                       className="py-1"
                       role="menu"
                       aria-orientation="vertical"
                     >
+                      {' '}
                       {item.children.map(child => (
                         <Link
                           key={child.label}
@@ -133,57 +135,55 @@ const Navbar: React.FC = () => {
                           className="text-left block px-4 py-2 text-sm text-gray-700 hover:bg-primary-50 hover:text-primary-600"
                           role="menuitem"
                         >
-                          {child.label}
+                          {' '}
+                          {child.label}{' '}
                         </Link>
-                      ))}
-                    </div>
+                      ))}{' '}
+                    </div>{' '}
                   </div>
-                )}
+                )}{' '}
               </div>
-            ))}
-          </div>
+            ))}{' '}
+          </div>{' '}
           <div className="hidden lg:flex items-center space-x-6">
+            {' '}
             <Link
               to="/about"
               className="flex items-center text-gray-700 hover:text-primary-600 font-medium transition-colors"
             >
-              About
-            </Link>
+              {' '}
+              About{' '}
+            </Link>{' '}
             {isMeilisearchEnabled && (
               <Link
                 to="/search"
                 className="flex items-center text-gray-700 hover:text-primary-600 font-medium transition-colors"
               >
-                <Search className="h-4 w-4 mr-1" />
-                Search
+                {' '}
+                <Search className="h-4 w-4 mr-1" /> Search{' '}
               </Link>
-            )}
-            {/* <Link
-              to="/sitemap"
-              className="flex items-center text-gray-700 hover:text-primary-600 font-medium transition-colors"
-            >
-              Sitemap
-            </Link> */}
-          </div>
-
-          {/* Mobile menu button */}
+            )}{' '}
+            {/* <Link to="/sitemap" className="flex items-center text-gray-700 hover:text-primary-600 font-medium transition-colors" > Sitemap </Link> */}{' '}
+          </div>{' '}
+          {/* Mobile menu button */}{' '}
           <div className="lg:hidden flex items-center">
+            {' '}
             <button
               onClick={toggleMenu}
               className="inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:text-primary-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary-500"
             >
-              <span className="sr-only">Open main menu</span>
+              {' '}
+              <span className="sr-only">Open main menu</span>{' '}
               {isOpen ? (
                 <X className="block h-6 w-6" aria-hidden="true" />
               ) : (
                 <Menu className="block h-6 w-6" aria-hidden="true" />
-              )}
-            </button>
-          </div>
-        </div>
-      </div>
-
-      {/* Mobile menu */}
+              )}{' '}
+            </button>{' '}
+          </div>{' '}
+        </div>{' '}
+      </div>{' '}
+      {/* Mobile menu */}{' '}
       <div className={`lg:hidden ${isOpen ? 'block' : 'hidden'}`}>
         <div className="container mx-auto px-2 pt-2 pb-4 space-y-1 border-t border-gray-200 bg-white">
           {mainNavigation.map(item => (
@@ -192,7 +192,7 @@ const Navbar: React.FC = () => {
                 onClick={() => toggleSubmenu(item.label)}
                 className="w-full flex justify-between items-center px-4 py-2 text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-primary-500"
               >
-                {t(`navbar.${item.label.replace(' ', '').toLowerCase()}`)}
+                {t(`navbar.${item.label.replace(' ', '').toLowerCase()}`)}{' '}
                 {item.children && (
                   <ChevronDown
                     className={`h-5 w-5 transition-transform ${
