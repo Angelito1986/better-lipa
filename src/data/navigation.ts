@@ -33,6 +33,10 @@ export const mainNavigation: NavigationItem[] = [
     label: 'Sino Sila',
     href: '/sino-sila/index.html',
   },
+  {
+    label: 'CrimeWatch',
+    href: 'https://crimewatch.bettergov.ph',
+  },
 ];
 
 export const footerNavigation = {
@@ -72,6 +76,10 @@ export const footerNavigation = {
         {
           label: 'Sino Sila? Lawmakers Tracker',
           href: '/sino-sila/index.html',
+        },
+        {
+          label: 'CrimeWatch Public Safety Data',
+          href: 'https://crimewatch.bettergov.ph',
         },
         { label: 'Open Data', href: 'https://data.gov.ph' },
         { label: 'Freedom of Information', href: 'https://www.foi.gov.ph' },
