@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { X, Menu, ChevronDown, Globe, Search } from 'lucide-react';
 import { mainNavigation } from '../../data/navigation';
 import type { LanguageType } from '../../types/index';
@@ -43,7 +43,7 @@ const Navbar: React.FC = () => {
               className="text-xs text-primary-600 hover:text-primary-700 font-semibold transition-colors"
               target="_blank"
             >
-              ðŸš€ Join Us
+              🚀 Join Us
             </a>
             <a
               href="https://bettergov.ph/about"
@@ -220,7 +220,7 @@ const Navbar: React.FC = () => {
             onClick={closeMenu}
             className="block px-4 py-2 text-base font-semibold text-primary-600 hover:bg-primary-50 hover:text-primary-700"
           >
-            ðŸš€ Join Us
+            🚀 Join Us
           </Link>
           <Link
             to="/about"
