@@ -110,7 +110,7 @@ const Navbar: React.FC = () => {
               <div key={item.label} className="relative group">
                 <a
                   href={item.href}
-                  className="flex items-center text-gray-700 hover:text-primary-600 font-medium transition-colors"
+                  className="flex items-center px-2.5 py-1.5 rounded-md text-sm font-medium text-gray-700 hover:text-primary-600 hover:bg-gray-50 transition-colors"
                 >
                   {t(`navbar.${item.label.replace(' ', '').toLowerCase()}`)}{' '}
                   {item.children && (
@@ -143,11 +143,11 @@ const Navbar: React.FC = () => {
               </div>
             ))}{' '}
           </div>{' '}
-          <div className="hidden lg:flex items-center space-x-6">
+          <div className="hidden lg:flex items-center space-x-5">
             {' '}
             <Link
               to="/about"
-              className="flex items-center text-gray-700 hover:text-primary-600 font-medium transition-colors"
+              className="flex items-center px-2.5 py-1.5 rounded-md text-sm font-medium text-gray-700 hover:text-primary-600 hover:bg-gray-50 transition-colors"
             >
               {' '}
               About{' '}
@@ -155,13 +155,13 @@ const Navbar: React.FC = () => {
             {isMeilisearchEnabled && (
               <Link
                 to="/search"
-                className="flex items-center text-gray-700 hover:text-primary-600 font-medium transition-colors"
+                className="flex items-center px-2.5 py-1.5 rounded-md text-sm font-medium text-gray-700 hover:text-primary-600 hover:bg-gray-50 transition-colors"
               >
                 {' '}
                 <Search className="h-4 w-4 mr-1" /> Search{' '}
               </Link>
             )}{' '}
-            {/* <Link to="/sitemap" className="flex items-center text-gray-700 hover:text-primary-600 font-medium transition-colors" > Sitemap </Link> */}{' '}
+            {/* <Link to="/sitemap" className="flex items-center px-2.5 py-1.5 rounded-md text-sm font-medium text-gray-700 hover:text-primary-600 hover:bg-gray-50 transition-colors" > Sitemap </Link> */}{' '}
           </div>{' '}
           {/* Mobile menu button */}{' '}
           <div className="lg:hidden flex items-center">
