@@ -51,7 +51,7 @@ export default function GovernmentActivitySection({
           <Card
             key={category.slug}
             hoverable
-            className="border-t-4 border-primary-500"
+            className="h-full flex flex-col border border-gray-200 border-t-4 border-t-primary-500 rounded-lg hover:border-primary-400 hover:shadow-md transition-all"
           >
             <Link
               to={`/government/${category.slug}`}
