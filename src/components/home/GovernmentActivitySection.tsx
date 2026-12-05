@@ -1,6 +1,6 @@
 import Section from '../ui/Section';
 import * as LucideIcons from 'lucide-react';
-import { Heading } from '../ui/Heading';
+import {} from '../ui/';
 import { Text } from '../ui/Text';
 import { useTranslation } from '../../hooks/useTranslation';
 import { Card, CardContent } from '@bettergov/kapwa/card';
@@ -27,7 +27,6 @@ interface GovernmentActivitySectionProps {
 }
 
 export default function GovernmentActivitySection({
-  title,
   description,
 }: GovernmentActivitySectionProps = {}) {
   const { t } = useTranslation();
@@ -43,11 +42,10 @@ export default function GovernmentActivitySection({
 
   return (
     <Section id="#government">
-      <Heading level={2}>{title || t('title')}</Heading>
-      <Text className="text-gray-600 mb-6">
+      {' '}
+      <Text className="text-xl md:text-2xl font-extrabold tracking-tight bg-gradient-to-r from-red-600 via-amber-500 via-emerald-500 to-blue-600 bg-clip-text text-transparent mb-6">
         {description || t('governmentActivity.description')}
       </Text>
-
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
         {displayedCategories.map(category => (
           <Card
