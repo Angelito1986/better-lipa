@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { X, Menu, ChevronDown, Globe, Search } from 'lucide-react';
 import { mainNavigation } from '../../data/navigation';
 import type { LanguageType } from '../../types/index';
@@ -43,7 +43,7 @@ const Navbar: React.FC = () => {
               className="text-xs text-primary-600 hover:text-primary-700 font-semibold transition-colors"
               target="_blank"
             >
-              🚀 Join Us
+              ðŸš€ Join Us
             </a>
             <a
               href="https://bettergov.ph/about"
@@ -89,18 +89,16 @@ const Navbar: React.FC = () => {
         <div className="flex justify-between items-center py-3">
           <div className="flex items-center">
             <Link to="/" className="flex items-center group">
-              <div className="relative h-16 w-16 md:h-20 md:w-20 mr-3.5 shrink-0 rounded-full overflow-hidden shadow-md ring-2 ring-red-700/20 transition-transform group-hover:scale-105">
-                <img
-                  src="/better-lipa-logo.png"
-                  alt="Better Lipa Logo"
-                  className="h-full w-full object-cover scale-[1.26]"
-                />
-              </div>
+              <img
+                src="/better-lipa-logo.svg"
+                alt="Better Lipa Logo"
+                className="h-16 md:h-20 w-auto mr-3.5 shrink-0 drop-shadow-sm transition-transform group-hover:scale-105"
+              />
               <div>
-                <div className="text-black font-extrabold text-lg leading-tight">
-                  {import.meta.env.VITE_GOVERNMENT_NAME}
+                <div className="text-gray-900 font-extrabold text-xl md:text-2xl tracking-tight leading-none">
+                  {import.meta.env.VITE_GOVERNMENT_NAME || 'Better Lipa'}
                 </div>
-                <div className="text-xs md:text-sm font-semibold text-gray-800">
+                <div className="text-xs md:text-sm font-medium text-gray-600 mt-1">
                   {t('site_description')}
                 </div>
               </div>
@@ -222,7 +220,7 @@ const Navbar: React.FC = () => {
             onClick={closeMenu}
             className="block px-4 py-2 text-base font-semibold text-primary-600 hover:bg-primary-50 hover:text-primary-700"
           >
-            🚀 Join Us
+            ðŸš€ Join Us
           </Link>
           <Link
             to="/about"
