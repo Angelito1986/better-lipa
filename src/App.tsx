@@ -6,6 +6,7 @@ import Home from './pages/Home';
 import ScrollToTop from './components/ui/ScrollToTop';
 import Services from './pages/Services';
 import Document from './pages/Document';
+import About from './pages/About';
 import Government from './pages/Government';
 import Search from './pages/Search';
 import { isMeilisearchEnabled } from './lib/meilisearch';
@@ -36,6 +37,8 @@ function App() {
               {isMeilisearchEnabled && (
                 <Route path="/search" element={<Search />} />
               )}
+              <Route path="/about" element={<About />} />
+              <Route path="/:lang/about" element={<About />} />
               <Route path="/:lang/:documentSlug" element={<Document />} />
               <Route path="/:documentSlug" element={<Document />} />
             </Routes>
